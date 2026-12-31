@@ -1,0 +1,1 @@
+Course? course = context.Courses is not null ? await _context.Courses.Include(c=> c.Assignments).FirstOrDefaultAsync(m => m.CourseId == id)) : null;

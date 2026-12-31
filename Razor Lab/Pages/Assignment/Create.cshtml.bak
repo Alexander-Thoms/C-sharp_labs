@@ -1,0 +1,8 @@
+foreach(Course course in _context.Courses)
+{
+    string optiontext = ${course.title} ({course.Code})";
+    string optionvalueattribute = course.CourseId.Tostring();
+    selectListItem option = new selectListItem(optiontext, optionvalueattribute);
+    courseSelectOptions.Add(option);
+    coursesSelect = new SelectList(courseSelectOptions, "value", "Text");
+}
